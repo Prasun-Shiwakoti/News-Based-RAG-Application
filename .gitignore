@@ -1,0 +1,71 @@
+# Virtual Environments
+genai-ollama/
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Database and Vector Store
+chroma/
+chroma.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated files
+news_articles.json
+*.log
+*.csv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+tmp/
+
+# Project specific
+*.bak
+old/
+archive/
